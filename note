@@ -1,0 +1,5 @@
+// for new pc just run this command in terminal to install all dependencies:
+    //npm install --no-bin-links
+
+    
+// npm install express mongoose dotenv cors --no-bin-links
